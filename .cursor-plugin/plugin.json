@@ -1,0 +1,20 @@
+{
+  "name": "thebet365api-mcp",
+  "displayName": "bet365 API",
+  "version": "0.1.0",
+  "description": "Unofficial bet365 odds from thebet365api.com: NBA and NFL player props, US main lines and soccer, with capture times and line history. Not affiliated with bet365.",
+  "author": {
+    "name": "bet365 API",
+    "url": "https://thebet365api.com"
+  },
+  "homepage": "https://thebet365api.com",
+  "repository": "https://github.com/johnnycapital/thebet365api-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "bet365",
+    "sports-odds",
+    "player-props"
+  ],
+  "logo": "assets/logo.png"
+}
